@@ -11,6 +11,7 @@ I take generative AI into production in B2B management software: from discovery 
 ### Selected work on this profile
 
 - [ERP agents over MCP](https://github.com/FranksSPowell/erp-agents-mcp-demo) — multi-agent ERP assistant with a read-only MCP server, specialist routing and a 26-case evaluation set. Includes invented data, an offline baseline and automated tests.
+- [Visual WMS case study](https://github.com/FranksSPowell/wms-case-study) — product design for a multi-tenant warehouse management SaaS with QR/RFID and AI: product decisions, architecture, operational flows and screen mockups.
 - [TrazaAgro](https://github.com/FranksSPowell/TrazaAgro) — desktop app that pulls deposit data from Argentina's SENASA traceability API and exports it to Excel.
 - [Content recommender](https://github.com/FranksSPowell/TrabajoGrupo16) — section recommender for a digital newspaper (user similarity + XGBoost + history). Data Science postgrad, UCEMA.
 - [Financial asset analysis](https://github.com/FranksSPowell/ProyectoIntegradorPython_AnalisisFinanciero) — Python console tool for historical price analysis.
